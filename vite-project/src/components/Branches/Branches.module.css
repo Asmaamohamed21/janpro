@@ -1,0 +1,184 @@
+.branchesSection {
+  background-color: #f7f7f7;
+  min-height: 100vh;
+  padding: 70px 0 90px;
+  position: relative;
+  z-index: 2;
+}
+
+.wrapper {
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+.headingBox {
+  text-align: center;
+  margin-bottom: 34px;
+}
+
+.title {
+  font-size: 42px;
+  line-height: 1.1;
+  font-weight: bold;
+  color: #2e3192
+;
+  margin-bottom: 10px;
+}
+
+.desc {
+  font-size: 14px;
+  color: #5f6773;
+  line-height: 1.7;
+  max-width: 430px;
+  margin: 0 auto;
+}
+
+.cardsBox {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.branchCard {
+  background-color: #f0f0f0;
+  border-radius: 16px;
+  padding: 22px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+}
+
+.leftSide {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  flex: 1;
+}
+
+.branchIcon {
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  border-radius: 50%;
+  background-color: #e2e2e2;
+  color: #2e3192
+;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+.branchTitle {
+  font-size: 20px;
+  font-weight: 700;
+  color: #2e3192
+;
+  margin: 0 0 6px;
+}
+
+.branchAddress {
+  font-size: 13px;
+  color: #5f6773;
+  line-height: 1.7;
+  margin: 0;
+  max-width: 520px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.actionBtn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background-color: #e2e2e2;
+  color: #2e3192
+;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.actionBtn:hover {
+  background-color: #d7dbe4;
+}
+
+.bottomBtnBox {
+  text-align: center;
+  margin-top: 130px;
+}
+
+.bottomBtn {
+  border: 1px solid #b8c7e6;
+  background-color: transparent;
+  color: #1646b8;
+  border-radius: 999px;
+  padding: 8px 18px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.bottomBtn:hover {
+  background-color: #edf3ff;
+}
+
+@media (max-width: 992px) {
+  .title {
+    font-size: 36px;
+  }
+
+  .branchCard {
+    padding: 20px 18px;
+  }
+
+  .branchTitle {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .branchesSection {
+    padding: 50px 14px 60px;
+  }
+
+  .wrapper {
+    max-width: 100%;
+  }
+
+  .title {
+    font-size: 30px;
+  }
+
+  .desc {
+    font-size: 13px;
+  }
+
+  .branchCard {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .leftSide {
+    width: 100%;
+  }
+
+  .actions {
+    margin-top: 8px;
+  }
+
+  .bottomBtnBox {
+    margin-top: 80px;
+  }
+}

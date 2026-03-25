@@ -1,0 +1,157 @@
+.section {
+  height: 300vh;
+  background: #f5f5f5;
+  position: relative;
+  z-index: 20;
+}
+
+.stickyBox {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  z-index: 21;
+}
+
+.track {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  width: max-content;
+  padding: 0 4vw;
+  will-change: transform;
+}
+
+.introPanel {
+  width: vw;
+  /* min-width: 92vw; */
+  height: auto;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-right: 40px;
+}
+
+.badge {
+  display: inline-block;
+  width: fit-content;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background-color: #e8f0ff;
+  color: #0d4ab3;
+  border: 1px solid #bfd0f3;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.title {
+  font-size: 56px;
+  line-height: 1.12;
+  font-weight: 700;
+  color: #0d4ab3;
+  margin: 0 0 20px;
+}
+
+.desc {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #5b6472;
+  margin: 0;
+  max-width: 620px;
+}
+
+.card {
+  width: 360px;
+  height: 500px;
+  border-radius: 28px;
+  overflow: hidden;
+  position: relative;
+  flex-shrink: 0;
+  background: #ddd;
+}
+
+.cardImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 24px;
+  color: white;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.8),
+    rgba(0, 0, 0, 0.25),
+    rgba(0, 0, 0, 0.05)
+  );
+}
+
+.overlay h3 {
+  margin: 0 0 12px;
+  font-size: 30px;
+  line-height: 1.3;
+  font-weight: 700;
+}
+
+.overlay p {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+@media (max-width: 992px) {
+  .section {
+    height: auto;
+    padding: 60px 0;
+  }
+
+  .stickyBox {
+    position: static;
+    height: auto;
+    overflow: visible;
+  }
+
+  .track {
+    transform: none !important;
+    overflow-x: auto;
+    padding: 0 20px;
+  }
+
+  .introPanel {
+    width: 85vw;
+    min-width: 85vw;
+  }
+
+  .title {
+    font-size: 42px;
+  }
+
+  .desc {
+    font-size: 16px;
+  }
+
+  .card {
+    width: 280px;
+    height: 420px;
+  }
+
+  .overlay h3 {
+    font-size: 22px;
+  }
+
+  .overlay p {
+    font-size: 14px;
+  }
+}

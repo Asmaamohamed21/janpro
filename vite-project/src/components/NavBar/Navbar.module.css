@@ -1,0 +1,85 @@
+.customNav {
+  background-color: #003da5;
+}
+
+.logo {
+  max-width: 100%;
+}
+
+.navLinks {
+  gap: 14px;
+}
+
+.link {
+  color: white !important;
+  font-weight: bold !important;
+  font-size: 12px;
+  padding: 4px 5px !important;
+  border-radius: 999px;
+}
+
+
+.activeLink {
+  background-color: white;
+  color: #0047ba !important;
+  padding: 2px;
+}
+
+.quoteBtn {
+  color: white;
+  border: 1px solid white;
+  border-radius: 999px;
+  padding: 4px 8px;
+  font-weight: 500;
+  font-size: 12px !important;
+}
+
+.quoteBtn:hover {
+  background-color: white;
+  color: #0047ba;
+}
+
+.langSwitcher {
+  background-color: white;
+  border-radius: 999px;
+  padding: 1px;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.langBtn {
+  border: none;
+  background-color: transparent;
+  color: #0047ba;
+  border-radius: 999px;
+  min-width: 38px;
+  height: 30px;
+  padding: 0 10px;
+  font-weight: 700;
+  font-size: 10px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.langActive {
+  background-color: #0047ba;
+  color: white;
+}
+@media (max-width: 991.98px) {
+  .navLinks {
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+
+  .rightSide {
+    flex-direction: column;
+    align-items: flex-start !important;
+  }
+
+  .quoteBtn {
+    width: 100%;
+  }
+}

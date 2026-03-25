@@ -1,0 +1,93 @@
+.homeSection {
+  position: relative;
+    top: 0;
+  min-height: 100vh;
+  z-index: 1;
+  background-image: url("../../assets/images/MainHero.WEBP");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+}
+
+.homeOverlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 1;
+}
+
+.homeContent {
+  position: relative;
+  z-index: 2;
+}
+
+.subsidiaryBadge {
+  display: inline-flex;
+  align-items: center;
+  background-color: #fff;
+  color: #0d4db7;
+  padding: 16px 28px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.homeTitle {
+  color: #fff;
+  font-weight: 800;
+  line-height: 1.1;
+  font-size: 36px;
+  margin-bottom: 0;
+}
+
+.homeDesc {
+  color: #fff;
+  font-size: clamp(1rem, 1.5vw, 1.5rem);
+  line-height: 1.8;
+  max-width: 900px;
+}
+
+.quoteBtn {
+  background-color: #b7df2d !important;
+  color: #0d4db7 !important;
+  border: none !important;
+  border-radius: 999px !important;
+  padding: 18px 32px !important;
+  font-size: 1.2rem !important;
+  font-weight: 700 !important;
+}
+
+.phoneBtn {
+  background: transparent !important;
+  color: #fff !important;
+  border: 1.5px solid #fff !important;
+  border-radius: 999px !important;
+  padding: 18px 32px !important;
+  font-size: 1.2rem !important;
+  font-weight: 600 !important;
+}
+
+@media (max-width: 991.98px) {
+  .homeSection {
+    min-height: auto;
+  }
+
+  .homeContent :global(.row) {
+    min-height: auto !important;
+    padding-top: 140px;
+    padding-bottom: 80px;
+  }
+
+  .subsidiaryBadge {
+    font-size: 16px;
+    padding: 12px 18px;
+  }
+
+  .quoteBtn,
+  .phoneBtn {
+    width: 100%;
+    text-align: center;
+  }
+}

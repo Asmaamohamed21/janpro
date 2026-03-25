@@ -1,0 +1,125 @@
+.contactOfferSection {
+  background-color: #f7f7f7;
+  min-height: 100vh;
+  padding: 80px 0;
+  position: relative;
+  z-index: 2;
+}
+
+.contactWrapper {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+/* HEADER */
+.headingBox {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.contactBadge {
+  border: 1px solid #b7c5e6;
+  background: transparent;
+  color: #0d47b5;
+  border-radius: 30px;
+  padding: 8px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.offerTitle {
+  font-size: 64px;
+  font-weight: 800;
+  color: #0d47b5;
+  margin-bottom: 15px;
+}
+
+.offerText {
+  max-width: 520px;
+  margin: 0 auto;
+  color: #5e6673;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* CARDS */
+.infoCard {
+  background: #f0f0f0;
+  border-radius: 16px;
+  padding: 20px;
+  min-height: 100px;
+}
+
+.iconCircle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #e3e3e3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0d47b5;
+  margin-bottom: 10px;
+}
+
+.infoText {
+  color: #0d47b5;
+  font-weight: 500;
+}
+
+/* FORM */
+.offerForm {
+  margin-top: 35px;
+}
+
+.customInput {
+  background: #f0f0f0 !important;
+  border: none !important;
+  border-radius: 12px !important;
+  height: 48px;
+  padding: 12px 16px !important;
+  box-shadow: none !important;
+}
+
+.customInput::placeholder {
+  color: #9aa3b2;
+}
+
+.customTextarea {
+  height: 120px !important;
+  resize: none;
+}
+
+/* BUTTON */
+.sendBtn {
+  width: 100%;
+  margin-top: 25px;
+  height: 50px;
+  border-radius: 30px;
+  border: none;
+  background: #0d47b5;
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.sendBtn:hover {
+  background: #0a3990;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .offerTitle {
+    font-size: 40px;
+  }
+
+  .infoCard {
+    text-align: center;
+  }
+
+  .iconCircle {
+    margin: 0 auto 10px;
+  }
+}
